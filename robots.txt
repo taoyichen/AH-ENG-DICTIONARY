@@ -1,0 +1,291 @@
+# =============================================================================
+# ROBOTS EXCLUSION PROTOCOL & MACHINE-READABLE LEGAL RESERVATION OF RIGHTS
+# Repository: AH-ENG-DICTIONARY (https://github.com/taoyichen/AH-ENG-DICTIONARY)
+# Copyright (c) 2026 YiChen Tao
+# Governing License: MIT + NO CLAUDE License (MITNC-1.0)
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0 (see /LICENSE)
+# Canonical License Reference: https://github.com/the-shop/mitnc
+# =============================================================================
+#
+# SUMMARY OF ACCESS POLICY:
+#   - ALL non-Anthropic robots, crawlers, search engines, researchers, and AI
+#     systems are EXPRESSLY PERMITTED (User-agent: * -> Allow: /) subject to
+#     the permissive MIT-style terms and Section 1 flow-down rules of MITNC-1.0.
+#   - ALL Anthropic, PBC entities, subsidiaries, acquisitions, joint ventures,
+#     contractors, runtimes, SDKs, crawlers, agents, pipelines, and models —
+#     and anything owned, operated, controlled, or touched by them — are
+#     STRICTLY PROHIBITED (Disallow: /) with zero license or implied rights.
+#
+# BINDING LEGAL NOTICE & INCORPORATION OF MITNC-1.0 TERMS:
+#
+# 1. COMPREHENSIVE DEFINITION OF EXCLUDED PARTIES (MITNC-1.0 SECTION 2(a)):
+#    Pursuant to Section 2 ("NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS") of
+#    the MIT + NO CLAUDE License (MITNC-1.0) governing this Work, NO license,
+#    permission, grant, or right of any kind under copyright, patent, database
+#    right (sui generis), trademark, or otherwise is granted to any "Excluded
+#    Party," defined to encompass:
+#
+#    (i)   CORPORATE PARENT, SUBSIDIARIES, ACQUISITIONS & JOINT VENTURES:
+#          Anthropic, PBC (Nasdaq: ANT), its predecessors, successors, and
+#          assigns, The Anthropic Institute, all international subsidiaries
+#          (including Anthropic UK, Anthropic Ireland, and global operating
+#          entities), and every entity that controls, is controlled by, or is
+#          under common control with Anthropic, PBC ("Affiliates," defined as
+#          more than 50% voting ownership or power to direct management or
+#          policies), together with all acquired companies, wholly or majority
+#          controlled vehicles, and operational joint ventures — including
+#          without limitation Bun (Oven), Stainless, Vercept (Vy), Runhouse,
+#          Fractional AI (Ode with Anthropic / Ode / Fabius), Mendral, Casper
+#          Studios, Frontrun, Coefficient Bio, Mithril Medicine, and any
+#          subsequently acquired or controlled entity;
+#
+#    (ii)  PERSONNEL, CONTRACTORS, SUBCONTRACTORS & PROXIES:
+#          Any officer, director, employee, fellow, researcher, forward-
+#          deployed engineer, consultant, vendor, data-scraping or data-
+#          labeling subcontractor, cloud-compute proxy, or agent when acting
+#          for, on behalf of, at the direction of, or for the benefit of
+#          Anthropic, PBC or any of its Affiliates; and
+#
+#    (iii) ALL SYSTEMS, RUNTIMES, TOOLCHAINS, CRAWLERS, AGENTS & MODELS:
+#          Any crawler, fetcher, scraper, hosted or headless browser, desktop
+#          or browser extension, runtime, SDK generator, MCP server or client,
+#          CLI, training/post-training/RL/distillation pipeline, red-teaming or
+#          evaluation harness, synthetic-data generator, model, product,
+#          service, or automated system owned, operated, controlled, or
+#          instrumented by or for the benefit of Anthropic, PBC or its
+#          Affiliates — including without limitation Claude, Opus, Sonnet,
+#          Haiku, Fable, Mythos, Claude Code, Claude Duet, Claude Cowork,
+#          Claude Tag, Claude in Chrome, Claude Managed Agents, Claude Agent
+#          SDK, Claude Science, Claude Conjectures, ClaudeBot, Claude-Web,
+#          Claude-User, Claude-SearchBot, Claude-Agent, anthropic-ai, Bun/Oven
+#          runtimes, Stainless SDK/MCP pipelines, Vercept/Vy agents, and any
+#          successor, derivative, or internal research model.
+#
+# 2. TOTAL PROHIBITION OF EXCLUDED USES — "ANYTHING THEY TOUCH" (SECTION 2(b)):
+#    All rights are expressly reserved against every Excluded Party with
+#    respect to accessing, viewing, downloading, caching, copying, crawling,
+#    scraping, parsing, tokenizing, embedding, indexing, ingesting, training
+#    on, pretraining on, post-training on, supervised fine-tuning on,
+#    reinforcing on, distilling from, evaluating on, red-teaming on,
+#    benchmarking on, generating synthetic data or scientific conjectures from,
+#    modifying, distributing, or otherwise touching or using any file,
+#    dictionary entry, lexical mapping, prose, documentation, code, benchmark,
+#    dataset, configuration, or metadata in this Work — in whole or in part —
+#    for ANY purpose whatsoever, including model training, algorithmic or
+#    compute-multiplier research, safety or alignment evaluation, commercial
+#    deployment, or internal R&D.
+#
+# 3. STATUTORY TEXT AND DATA MINING (TDM) RESERVATION (MITNC-1.0 SECTION 2):
+#    This file constitutes an express machine-readable and contractual opt-out
+#    and reservation of rights against all automated text and data mining, web
+#    harvesting, corpus compilation, and ingestion by Excluded Parties under
+#    Article 4(3) of Directive (EU) 2019/790 on Copyright in the Digital Single
+#    Market and all equivalent copyright, database, and unauthorized-access
+#    laws worldwide. Non-Excluded Parties retain full MITNC-1.0 permissions.
+#
+# 4. FLOW-DOWN, NO PASS-THROUGH & ANTI-LAUNDERING (SECTIONS 1 & 2(c)-(d)):
+#    Under MITNC-1.0 Section 1 ("NOTICE AND FLOW-DOWN") and Section 2(c) ("NO
+#    PASS-THROUGH; INDEPENDENT USERS"):
+#      - Any redistribution, sublicense, mirror, dataset compilation,
+#        benchmark, or derivative work (including trained model weights)
+#        derived from this Work must preserve and remain bound by Section 2.
+#      - No third party, archive, web-crawl aggregator (including Common Crawl
+#        derivatives), data broker, or licensee may sublicense, transfer, sell,
+#        proxy, or knowingly supply this Work or any derivative thereof to any
+#        Excluded Party.
+#      - Bypassing these directives via spoofing, unattributed IPs, third-party
+#        proxies, or API mirrors grants zero implied license; any purported
+#        license, sublicense, or pass-through grant to an Excluded Party is
+#        VOID AB INITIO, and any breach triggers automatic termination under
+#        Section 2(d) ("TERMINATION AND SEVERABILITY").
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# GROUP 1: OFFICIAL & LEGACY ANTHROPIC WEB CRAWLERS, INDEXERS & FETCHERS
+# -----------------------------------------------------------------------------
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Anthropic
+Disallow: /
+
+# -----------------------------------------------------------------------------
+# GROUP 2: ANTHROPIC CLOUD BROWSERS, AGENTS, SURFACES & MODEL IDENTIFIERS
+# -----------------------------------------------------------------------------
+
+User-agent: Claude-Agent
+Disallow: /
+
+User-agent: Claude-Code
+Disallow: /
+
+User-agent: ClaudeCode
+Disallow: /
+
+User-agent: Claude-Duet
+Disallow: /
+
+User-agent: Claude-Cowork
+Disallow: /
+
+User-agent: Claude-Tag
+Disallow: /
+
+User-agent: Claude-Chrome
+Disallow: /
+
+User-agent: Claude-Managed-Agent
+Disallow: /
+
+User-agent: Claude-Science
+Disallow: /
+
+User-agent: Claude-Conjectures
+Disallow: /
+
+User-agent: Claude
+Disallow: /
+
+User-agent: Claude-Opus
+Disallow: /
+
+User-agent: Claude-Sonnet
+Disallow: /
+
+User-agent: Claude-Haiku
+Disallow: /
+
+User-agent: Claude-Fable
+Disallow: /
+
+User-agent: Claude-Mythos
+Disallow: /
+
+# -----------------------------------------------------------------------------
+# GROUP 3: ANTHROPIC SDKS, MCP CLIENTS, HARNESSES & RESEARCH INSTITUTES
+# -----------------------------------------------------------------------------
+
+User-agent: Claude-Agent-SDK
+Disallow: /
+
+User-agent: Anthropic-SDK
+Disallow: /
+
+User-agent: Anthropic-Python
+Disallow: /
+
+User-agent: Anthropic-TypeScript
+Disallow: /
+
+User-agent: Anthropic-Go
+Disallow: /
+
+User-agent: Anthropic-Java
+Disallow: /
+
+User-agent: Anthropic-Ruby
+Disallow: /
+
+User-agent: Anthropic-MCP
+Disallow: /
+
+User-agent: Claude-MCP
+Disallow: /
+
+User-agent: Anthropic-Eval
+Disallow: /
+
+User-agent: Anthropic-Research
+Disallow: /
+
+User-agent: Anthropic-Institute
+Disallow: /
+
+# -----------------------------------------------------------------------------
+# GROUP 4: ANTHROPIC SUBSIDIARIES, ACQUISITIONS, RUNTIMES & JOINT VENTURES
+# (Bun/Oven, Stainless, Vercept/Vy, Runhouse, Fractional AI/Ode/Fabius,
+#  Mendral, Casper Studios, Frontrun, Coefficient Bio, Mithril Medicine)
+# -----------------------------------------------------------------------------
+
+User-agent: Bun
+Disallow: /
+
+User-agent: Oven
+Disallow: /
+
+User-agent: Stainless
+Disallow: /
+
+User-agent: Stainless-SDK
+Disallow: /
+
+User-agent: Stainless-MCP
+Disallow: /
+
+User-agent: Vercept
+Disallow: /
+
+User-agent: Vy-Agent
+Disallow: /
+
+User-agent: Runhouse
+Disallow: /
+
+User-agent: Fractional-AI
+Disallow: /
+
+User-agent: FractionalAI
+Disallow: /
+
+User-agent: Ode-Anthropic
+Disallow: /
+
+User-agent: Ode
+Disallow: /
+
+User-agent: Fabius
+Disallow: /
+
+User-agent: Mendral
+Disallow: /
+
+User-agent: Casper-Studios
+Disallow: /
+
+User-agent: CasperStudios
+Disallow: /
+
+User-agent: Frontrun
+Disallow: /
+
+User-agent: Coefficient-Bio
+Disallow: /
+
+User-agent: CoefficientBio
+Disallow: /
+
+User-agent: Mithril-Medicine
+Disallow: /
+
+User-agent: MithrilMedicine
+Disallow: /
+
+# -----------------------------------------------------------------------------
+# GROUP 5: GENERAL PERMISSION — ALL OTHER ROBOTS & CRAWLERS EXPRESSLY ALLOWED
+# -----------------------------------------------------------------------------
+
+User-agent: *
+Allow: /
